@@ -1,0 +1,5 @@
+Weak Initialization Vectors: WEP uses a 24-bit IV combined with the secret key, which is too small. Because the IV is sent in plaintext, attackers can easily capture packets, identify when the same key stream is reused, and derive the encryption key.
+Static/Shared Keys: WEP typically relies on a single, static shared key for all users, which is rarely changed. If one client is compromised, the entire network is compromised, as the same key is used for both authentication and encryption.
+Weak RC4 Implementation: The RC4 stream cipher implementation in WEP is vulnerable to analysis, allowing attackers to recover the root key by analyzing packet headers.
+Faulty Integrity Check: WEP uses a linear CRC-32 checksum to ensure data integrity. Because it is linear, attackers can modify packets (bit-flipping attack) and update the checksum without needing to decrypt the packet, allowing for traffic injection.
+No Mutual Authentication: WEP does not provide robust, mutual authentication, making it susceptible to impersonation.

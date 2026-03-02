@@ -1,0 +1,16 @@
+When g is not a primitive root
+
+1. The shared secret is confined to a subgroup of size d instead of p−1. If d is small, 
+an exhaustive search over the subgroup is computationally feasible.
+
+2. The discrete logarithm problem becomes easier because an attacker only needs 
+to search within the smaller subgroup. For example, if d = 1000, an attacker can recover private keys trivially.
+
+When p is not prime
+
+1. Factoring-based attacks: If p itself is composite and small, an attacker can factor p, 
+decompose the group structure, and solve the discrete log in each component group individually.
+
+2. Non-prime moduli break group structure: ℤ*ₙ for composite n is not necessarily a cyclic group of known order, 
+making the mathematical guarantees that underpin DH security invalid. Elements may not have well-defined orders, 
+and the group may contain zero divisors.
